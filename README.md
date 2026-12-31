@@ -2,7 +2,11 @@
 
 ### Hi, I'm Mehmet Fatih
 
-I run [Lanternkind](https://lanternkind.com), a software studio in Türkiye. We build apps that make reading, speaking and paperwork easier. I have been writing software since 2003.
+I'm a software architect, a father, and the founder of [Lanternkind](https://lanternkind.com), a software studio in Türkiye.
+
+I started in 2003 with C# and SQL, teaching a power company's computers to remember its subscribers. PHP and Laravel came next, then React and Vue, for classrooms that only existed on a screen. Solidity taught me to write code nobody can take back. Now I write Swift and Kotlin, software small enough to hold in your hand.
+
+When I'm not writing code I read philosophy and look at paintings.
 
 ### Apps
 
@@ -28,6 +32,6 @@ I run [Lanternkind](https://lanternkind.com), a software studio in Türkiye. We 
 
 ### Languages and frameworks
 
-Swift · SwiftUI · Kotlin · TypeScript · React · Python · PHP · Laravel · C# · Solidity
+Swift · SwiftUI · Kotlin · TypeScript · React · Vue · Python · PHP · Laravel · C# · SQL · Solidity
 
 [lanternkind.com](https://lanternkind.com) · [X](https://x.com/mfgocgun) · [LinkedIn](https://www.linkedin.com/in/mehmet-fatih-gocgun-43a591b1/) · support@lanternkind.com
