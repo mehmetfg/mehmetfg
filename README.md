@@ -2,7 +2,7 @@
 
 ### Hi, I'm Mehmet Fatih
 
-I'm a software architect, a father, and the founder of [Lanternkind](https://lanternkind.com), a software studio in Türkiye.
+I'm the founder of [Lanternkind](https://lanternkind.com), a software studio in Türkiye. I'm also a software architect and a father.
 
 I started in 2003 with C# and SQL, teaching a power company's computers to remember its subscribers. PHP and Laravel came next, then React and Vue, for classrooms that only existed on a screen. Solidity taught me to write code nobody can take back. Now I write Swift and Kotlin, software small enough to hold in your hand.
 
