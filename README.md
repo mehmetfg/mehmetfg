@@ -30,4 +30,4 @@ I run [Lanternkind](https://lanternkind.com), a software studio in Türkiye. We 
 
 Swift · SwiftUI · Kotlin · TypeScript · React · Python · PHP · Laravel · C# · Solidity
 
-[lanternkind.com](https://lanternkind.com) · [X](https://x.com/mfgocgun) · [LinkedIn](https://www.linkedin.com/in/mehmet-fatih-g%C3%B6%C3%A7g%C3%BCn-43a591b1/) · support@lanternkind.com
+[lanternkind.com](https://lanternkind.com) · [X](https://x.com/mfgocgun) · [LinkedIn](https://www.linkedin.com/in/mehmet-fatih-gocgun-43a591b1/) · support@lanternkind.com
