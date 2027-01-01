@@ -2,7 +2,7 @@
 
 ### Hi, I'm Mehmet Fatih
 
-Founder [@bylanternkind](https://x.com/bylanternkind). Software architect by profession, curious by nature, father by heart.
+Founder [@bylanternkind](https://x.com/bylanternkind). Software architect by profession, curious by nature, father.
 
 C#, SQL, PHP, Solidity, Swift — each taught me a different way to think.
 
